@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi Power | Portfolio Field</title>
+    <meta name="description" content="Portfolio field detail page for Multi Power clients and work samples." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=success-1" />
+  </head>
+  <body dir="ltr">
+    <div class="site-shell portfolio-detail-shell">
+      <header class="site-header" id="top">
+        <a class="brand" href="index.html#top" aria-label="Multi Power home">
+          <img src="assets/logo.png" alt="Multi Power logo" />
+          <span>Multi Power</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html#services" data-en="Free Consultation" data-ar="استشارة مجانية">Free Consultation</a>
+          <a href="index.html#work" data-en="Work" data-ar="الأعمال">Work</a>
+          <a href="index.html#process" data-en="Services" data-ar="خدماتنا">Services</a>
+          <a href="courses.html" data-en="Courses" data-ar="كورسات">Courses</a>
+          <a href="index.html#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="lang-toggle" type="button" aria-label="Switch language">AR</button>
+          <a class="header-cta" href="https://wa.me/201015520052" target="_blank" rel="noreferrer">
+            <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section class="portfolio-detail-hero">
+          <a class="back-link" href="index.html#work" data-en="Back to portfolio" data-ar="العودة إلى الأعمال">Back to portfolio</a>
+          <div class="detail-planet" id="detailPlanet" aria-hidden="true"></div>
+          <div class="portfolio-detail-copy">
+            <p class="eyebrow" id="detailEyebrow">Portfolio Field</p>
+            <h1 id="detailTitle">Our work in this field</h1>
+            <p id="detailDescription">Client samples, work, and results appear here based on the selected field.</p>
+          </div>
+          <div class="detail-stats" id="detailStats"></div>
+        </section>
+
+        <section class="detail-section">
+          <div class="detail-section-head">
+            <span>01</span>
+            <h2 data-en="Clients and case studies" data-ar="عملاء ودراسات حالة داخل المجال">Clients and case studies</h2>
+          </div>
+          <div class="detail-client-grid" id="detailClients"></div>
+        </section>
+
+        <section class="detail-section">
+          <div class="detail-section-head">
+            <span>02</span>
+            <h2 data-en="Selected work samples" data-ar="نماذج من العمل">Selected work samples</h2>
+          </div>
+          <div class="detail-work-grid" id="detailWorks"></div>
+        </section>
+
+        <section class="detail-section detail-system">
+          <div class="detail-section-head">
+            <span>03</span>
+            <h2 data-en="What we do for this field" data-ar="ما الذي نقدمه لهذا المجال؟">What we do for this field</h2>
+          </div>
+          <div class="detail-service-grid" id="detailServices"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© <span id="year"></span> Multi Power</p>
+        <a href="index.html#work" data-en="All fields" data-ar="كل المجالات">All fields</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi Power | Digital Marketing Agency</title>
+    <meta
+      name="description"
+      content="Multi Power is a digital marketing agency for content management, social media, production, paid ads, SEO, branding, and web design."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=success-1" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" id="top">
+        <a class="brand" href="#top" aria-label="Multi Power home">
+          <img src="assets/logo.png" alt="Multi Power logo" />
+          <span>Multi Power</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#services" data-en="Free Consultation" data-ar="استشارة مجانية">Services</a>
+          <a href="#work" data-en="Work" data-ar="الأعمال">Work</a>
+          <a href="#process" data-en="Services" data-ar="خدماتنا">Services</a>
+          <a href="courses.html" data-en="Courses" data-ar="كورسات">Courses</a>
+          <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="lang-toggle" type="button" aria-label="Switch language">AR</button>
+          <a class="header-cta" href="https://wa.me/201015520052" target="_blank" rel="noreferrer">
+            <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-label="Multi Power digital marketing">
+          <video class="hero-video" id="heroVideo" autoplay loop playsinline preload="auto">
+            <source src="/home-video.mp4" type="video/mp4" />
+          </video>
+          <img class="astronaut" src="assets/astronaut-real.png" alt="" aria-hidden="true" />
+          <div class="hero-overlay"></div>
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <div class="hero-buttons">
+                <a class="btn primary" href="#package" data-en="Start a project" data-ar="ابدأ مشروعك">
+                  Start a project
+                </a>
+                <a class="btn ghost" href="#services" data-en="Free consultation" data-ar="استشارة مجانية">
+                  Free consultation
+                </a>
+                <button class="sound-toggle" type="button" aria-label="Enable sound">
+                  <span data-en="Sound On" data-ar="تشغيل الصوت">Sound On</span>
+                </button>
+              </div>
+            </div>
+
+            <aside class="hero-panel reveal" aria-label="Agency highlights">
+              <div>
+                <span class="metric">360</span>
+                <p data-en="Full-funnel marketing support" data-ar="دعم تسويقي شامل">Full-funnel marketing support</p>
+              </div>
+              <div>
+                <span class="metric">09</span>
+                <p data-en="Core creative and performance services" data-ar="خدمات إبداعية وأدائية أساسية">
+                  Core creative and performance services
+                </p>
+              </div>
+              <div>
+                <span class="metric">24/7</span>
+                <p data-en="Campaign visibility and content momentum" data-ar="متابعة حملات واستمرارية محتوى">
+                  Campaign visibility and content momentum
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="package-builder band" id="package">
+          <div class="package-head reveal">
+            <span class="section-number">01</span>
+            <h2 data-en="Build the right package for your project" data-ar="قم ببناء الباقة المناسبة بمشروعك">Build the right package for your project</h2>
+          </div>
+
+          <form class="package-form reveal" id="packageForm">
+            <div class="form-row wide">
+              <label data-en="Choose where your ad appears" data-ar="حدد ظهور إعلانك">Choose where your ad appears</label>
+              <p class="field-note" data-en="You can choose one or more platforms for your ad placement." data-ar="يمكنك اختيار منصة واحدة أو أكثر لظهور إعلانك.">You can choose one or more platforms for your ad placement.</p>
+              <div class="ad-choice-box" id="adChoices"></div>
+              <p class="field-error" id="adChoicesError"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="budget" data-en="Set your ad budget" data-ar="حدد ميزانية إعلانك">Set your ad budget</label>
+              <input id="budget" name="budget" type="number" min="2000" step="100" value="2000" required />
+              <p class="field-note" data-en="The minimum starting budget is EGP 2,000." data-ar="الحد الأدنى للميزانية هو 2000 جنيه.">The minimum starting budget is EGP 2,000.</p>
+              <p class="field-error" id="budgetError"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="days" data-en="Number of days you want your ad to run" data-ar="عدد الأيام المراد فيها ظهور إعلانك">Number of days you want your ad to run</label>
+              <select id="days" name="days" required>
+                <option value="3" data-en="3 days" data-ar="3 أيام">3 days</option>
+                <option value="7" data-en="7 days" data-ar="7 أيام">7 days</option>
+                <option value="10" data-en="10 days" data-ar="10 أيام">10 days</option>
+                <option value="14" data-en="14 days" data-ar="14 يوم">14 days</option>
+                <option value="21" data-en="21 days" data-ar="21 يوم">21 days</option>
+                <option value="30" selected data-en="30 days" data-ar="30 يوم">30 days</option>
+                <option value="45" data-en="45 days" data-ar="45 يوم">45 days</option>
+                <option value="60" data-en="60 days" data-ar="60 يوم">60 days</option>
+                <option value="90" data-en="90 days" data-ar="90 يوم">90 days</option>
+              </select>
+              <p class="field-note" id="daysNote"></p>
+            </div>
+
+            <div class="form-row summary-row">
+              <h3 data-en="Cost breakdown" data-ar="تقسيمة التكلفة">Cost breakdown</h3>
+              <div class="cost-line">
+                <span data-en="Campaign budget" data-ar="ميزانية الحملة">Campaign budget</span>
+                <strong id="baseBudget">EGP 2,000</strong>
+              </div>
+              <div class="cost-line">
+                <span data-en="30% campaign setup and management" data-ar="30% إدارة وإنشاء الحملة الإعلانية">30% campaign setup and management</span>
+                <strong id="managementFee">EGP 600</strong>
+              </div>
+              <div class="cost-line">
+                <span data-en="14% value-added tax" data-ar="14% ضريبة قيمة مضافة">14% value-added tax</span>
+                <strong id="vatFee">EGP 364</strong>
+              </div>
+              <div class="cost-line total">
+                <span data-en="Final payment total" data-ar="المبلغ النهائي للدفع">Final payment total</span>
+                <strong id="finalTotal">EGP 2,964</strong>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="clientName"><span data-en="Your name" data-ar="اسمك">Your name</span> <span class="required-tag" data-en="Required" data-ar="مطلوب">Required</span></label>
+              <input id="clientName" name="clientName" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="form-row">
+              <label for="phone"><span data-en="Phone number" data-ar="رقم هاتفك">Phone number</span> <span class="required-tag" data-en="Required" data-ar="مطلوب">Required</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required />
+              <p class="field-error" id="phoneError"></p>
+            </div>
+
+            <div class="form-row wide">
+              <label for="pageLink"><span data-en="Social media page link for your project" data-ar="رابط صفحة مشروعك على السوشيال ميديا">Social media page link for your project</span> <span class="optional-tag" data-en="Optional" data-ar="اختياري">Optional</span></label>
+              <div class="page-link-row">
+                <input id="pageLink" name="pageLink" type="url" placeholder="https://..." />
+                <label class="inline-check">
+                  <input id="needsPage" name="needsPage" type="checkbox" />
+                  <span data-en="I do not have one and want it created" data-ar="ليس لدي وأريد الإنشاء">I do not have one and want it created</span>
+                </label>
+              </div>
+              <div class="page-preview" id="pagePreview" hidden>
+                <span data-en="Page preview" data-ar="معاينة الصفحة">Page preview</span>
+                <strong id="previewTitle" data-en="Page link" data-ar="رابط الصفحة">Page link</strong>
+                <a id="previewUrl" href="#" target="_blank" rel="noreferrer"></a>
+              </div>
+            </div>
+
+            <div class="form-row wide">
+              <label for="brief" data-en="Tell us what you want to achieve and the campaign goal" data-ar="اكتب ما تريد تحقيقه وهدف الحملة">Tell us what you want to achieve and the campaign goal</label>
+              <div class="brief-wrap">
+                <textarea id="brief" name="brief" rows="5" placeholder="Write a short description of your ad goal..." data-en-placeholder="Write a short description of your ad goal..." data-ar-placeholder="اكتب وصف مختصر لهدفك من الإعلان..." required></textarea>
+                <button class="mic-button" id="micButton" type="button" aria-label="Record a voice note" data-en-label="Record a voice note" data-ar-label="تسجيل فويس نوت">
+                  <span></span>
+                </button>
+              </div>
+              <p class="field-note" id="voiceStatus" data-en="Click the mic to record a voice note instead of typing." data-ar="اضغط على علامة المايك لتسجيل رسالة صوتية مباشرة بدل الكتابة.">Click the mic to record a voice note instead of typing.</p>
+              <audio class="voice-preview" id="voicePreview" controls hidden></audio>
+            </div>
+
+            <button class="submit-package" type="submit" data-en="Send request" data-ar="إرسال الطلب">Send request</button>
+          </form>
+
+          <div class="otp-panel" id="otpPanel" hidden>
+            <h3 data-en="Phone verification" data-ar="تأكيد رقم الهاتف">Phone verification</h3>
+            <p><span data-en="A verification code was sent to" data-ar="تم إرسال كود تحقق إلى">A verification code was sent to</span> <strong id="otpPhone"></strong>. <span data-en="Enter the code to confirm the request." data-ar="أدخل الكود لتأكيد الطلب.">Enter the code to confirm the request.</span></p>
+            <div class="otp-row">
+              <input id="otpCode" type="text" inputmode="numeric" maxlength="6" placeholder="Verification code" data-en-placeholder="Verification code" data-ar-placeholder="كود التحقق" />
+              <button id="verifyOtp" type="button" data-en="Confirm code" data-ar="تأكيد الكود">Confirm code</button>
+            </div>
+            <p class="field-note" data-en="For local preview, use code: 123456" data-ar="للمعاينة المحلية استخدم الكود: 123456">For local preview, use code: 123456</p>
+            <p class="field-error" id="otpError"></p>
+          </div>
+
+          <div class="success-panel" id="successPanel" hidden>
+            <div class="success-check" aria-hidden="true"></div>
+            <h3 data-en="Your request has been received" data-ar="تم استلام طلبك">Your request has been received</h3>
+            <p data-en="Keep your phone nearby. We will contact you within a maximum of 3 hours." data-ar="راقب هاتفك، سوف نتصل بك خلال مدة أقصاها 3 ساعات.">Keep your phone nearby. We will contact you within a maximum of 3 hours.</p>
+            <strong id="countdown">03:00:00</strong>
+          </div>
+        </section>
+
+        <section class="services consultation" id="services">
+          <div class="consultation-head reveal">
+            <span class="section-number">02</span>
+            <h2 data-en="Get your free marketing consultation" data-ar="احصل على استشارتك التسويقية المجانية">Get your free marketing consultation</h2>
+            <p data-en="You can now get your free marketing consultation from one of our professional experts." data-ar="يمكنك الآن الحصول على استشارتك التسويقية المجانية من أحد خبرائنا المحترفين.">You can now get your free marketing consultation from one of our professional experts.</p>
+          </div>
+
+          <form class="consultation-form reveal" id="consultationForm">
+            <div class="consultation-block wide">
+              <h3 data-en="Please select your consultation" data-ar="برجاء تحديد استشارتك">Please select your consultation</h3>
+              <div class="consultation-grid">
+                <label class="consultation-choice planet-mercury" data-planet="عطارد">
+                  <input type="radio" name="consultationType" value="استشارة زيادة المبيعات والأرباح" required />
+                  <span data-en="Sales and profit growth consultation" data-ar="استشارة زيادة المبيعات والأرباح">Sales and profit growth consultation</span>
+                </label>
+                <label class="consultation-choice planet-venus" data-planet="الزهرة">
+                  <input type="radio" name="consultationType" value="استشارة تحسين ظهور النشاط التجاري أونلاين" />
+                  <span data-en="Improve online business visibility" data-ar="استشارة تحسين ظهور النشاط التجاري أونلاين">Improve online business visibility</span>
+                </label>
+                <label class="consultation-choice planet-earth" data-planet="الأرض">
+                  <input type="radio" name="consultationType" value="استشارة بناء هوية وبراند قوي" />
+                  <span data-en="Build a strong brand identity" data-ar="استشارة بناء هوية وبراند قوي">Build a strong brand identity</span>
+                </label>
+                <label class="consultation-choice planet-mars" data-planet="المريخ">
+                  <input type="radio" name="consultationType" value="استشارة تحليل المنافسين والسوق" />
+                  <span data-en="Competitor and market analysis" data-ar="استشارة تحليل المنافسين والسوق">Competitor and market analysis</span>
+                </label>
+                <label class="consultation-choice planet-jupiter" data-planet="المشتري">
+                  <input type="radio" name="consultationType" value="استشارة اختيار أفضل طرق التسويق المناسبة لنشاطك" />
+                  <span data-en="Choose the best marketing channels for your business" data-ar="استشارة اختيار أفضل طرق التسويق المناسبة لنشاطك">Choose the best marketing channels for your business</span>
+                </label>
+                <label class="consultation-choice planet-saturn" data-planet="زحل">
+                  <input type="radio" name="consultationType" value="استشارة تطوير السوشيال ميديا بشكل احترافي" />
+                  <span data-en="Professional social media improvement" data-ar="استشارة تطوير السوشيال ميديا بشكل احترافي">Professional social media improvement</span>
+                </label>
+                <label class="consultation-choice planet-uranus" data-planet="أورانوس">
+                  <input type="radio" name="consultationType" value="استشارة تحسين نتائج الإعلانات وتقليل التكلفة" />
+                  <span data-en="Improve ad results and reduce cost" data-ar="استشارة تحسين نتائج الإعلانات وتقليل التكلفة">Improve ad results and reduce cost</span>
+                </label>
+                <label class="consultation-choice planet-neptune" data-planet="نبتون">
+                  <input type="radio" name="consultationType" value="استشارة جذب عملاء جدد باستمرار" />
+                  <span data-en="Consistently attract new customers" data-ar="استشارة جذب عملاء جدد باستمرار">Consistently attract new customers</span>
+                </label>
+                <label class="consultation-choice planet-pluto" data-planet="بلوتو">
+                  <input type="radio" name="consultationType" value="استشارة تحسين المحتوى وطريقة عرض الخدمات" />
+                  <span data-en="Improve content and service presentation" data-ar="استشارة تحسين المحتوى وطريقة عرض الخدمات">Improve content and service presentation</span>
+                </label>
+                <label class="consultation-choice planet-moon" data-planet="القمر">
+                  <input type="radio" name="consultationType" value="استشارة بناء خطة تسويق متكاملة" />
+                  <span data-en="Build a complete marketing plan" data-ar="استشارة بناء خطة تسويق متكاملة">Build a complete marketing plan</span>
+                </label>
+                <label class="consultation-choice planet-mercury" data-planet="عطارد">
+                  <input type="radio" name="consultationType" value="استشارة إطلاق مشروع أو براند جديد" />
+                  <span data-en="Launch a new project or brand" data-ar="استشارة إطلاق مشروع أو براند جديد">Launch a new project or brand</span>
+                </label>
+                <label class="consultation-choice planet-venus" data-planet="الزهرة">
+                  <input type="radio" name="consultationType" value="استشارة زيادة الثقة والمصداقية للنشاط التجاري" />
+                  <span data-en="Increase trust and credibility" data-ar="استشارة زيادة الثقة والمصداقية للنشاط التجاري">Increase trust and credibility</span>
+                </label>
+                <label class="consultation-choice planet-earth" data-planet="الأرض">
+                  <input type="radio" name="consultationType" value="استشارة تحسين معدل الطلبات أو الرسائل" />
+                  <span data-en="Improve inquiry and order rates" data-ar="استشارة تحسين معدل الطلبات والرسائل">Improve inquiry and order rates</span>
+                </label>
+                <label class="consultation-choice planet-mars" data-planet="المريخ">
+                  <input type="radio" name="consultationType" value="استشارة تطوير أفكار إبداعية للحملات والإعلانات" />
+                  <span data-en="Develop creative campaign and ad ideas" data-ar="استشارة تطوير أفكار إبداعية للحملات والإعلانات">Develop creative campaign and ad ideas</span>
+                </label>
+                <label class="consultation-choice planet-jupiter" data-planet="المشتري">
+                  <input type="radio" name="consultationType" value="استشارة إنشاء موقع أو صفحة احترافية لزيادة التحويلات" />
+                  <span data-en="Create a professional page or website for higher conversions" data-ar="استشارة إنشاء موقع أو صفحة احترافية لزيادة التحويلات">Create a professional page or website for higher conversions</span>
+                </label>
+                <label class="consultation-choice planet-saturn" data-planet="زحل">
+                  <input type="radio" name="consultationType" value="استشارة رفع قيمة البراند أمام المنافسين" />
+                  <span data-en="Raise brand value against competitors" data-ar="استشارة رفع قيمة البراند أمام المنافسين">Raise brand value against competitors</span>
+                </label>
+                <label class="consultation-choice planet-uranus" data-planet="أورانوس">
+                  <input type="radio" name="consultationType" value="استشارة تحسين أسلوب التواصل مع العملاء" />
+                  <span data-en="Improve customer communication style" data-ar="استشارة تحسين أسلوب التواصل مع العملاء">Improve customer communication style</span>
+                </label>
+                <label class="consultation-choice planet-neptune" data-planet="نبتون">
+                  <input type="radio" name="consultationType" value="استشارة زيادة الانتشار وبناء اسم معروف" />
+                  <span data-en="Increase reach and build a recognized name" data-ar="استشارة زيادة الانتشار وبناء اسم معروف">Increase reach and build a recognized name</span>
+                </label>
+                <label class="consultation-choice planet-pluto" data-planet="بلوتو">
+                  <input type="radio" name="consultationType" value="استشارة تطوير شكل النشاط التجاري على الإنترنت" />
+                  <span data-en="Improve online business presence" data-ar="استشارة تطوير حضور النشاط التجاري على الإنترنت">Improve online business presence</span>
+                </label>
+                <label class="consultation-choice planet-moon" data-planet="القمر">
+                  <input type="radio" name="consultationType" value="استشارة اختيار الفئة المستهدفة الصحيحة" />
+                  <span data-en="Choose the right target audience" data-ar="استشارة اختيار الفئة المستهدفة الصحيحة">Choose the right target audience</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="consultation-block">
+              <label for="consultationName" data-en="Your name" data-ar="اسمك">Your name</label>
+              <input id="consultationName" name="consultationName" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="consultation-block">
+              <label for="consultationPhone" data-en="Phone number" data-ar="رقم هاتفك">Phone number</label>
+              <input id="consultationPhone" name="consultationPhone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required />
+              <p class="field-error" id="consultationPhoneError"></p>
+            </div>
+
+            <div class="consultation-block wide">
+              <label for="consultationField" data-en="Tell us about your field. A link that shows your work is preferred." data-ar="حدثنا عن مجالك، ويفضل إضافة رابط يعرض نشاطك.">Tell us about your field. A link that shows your work is preferred.</label>
+              <div class="brief-wrap">
+                <textarea id="consultationField" name="consultationField" rows="5" placeholder="Write a short overview of your business or add your page / website link..." data-en-placeholder="Write a short overview of your business or add your page / website link..." data-ar-placeholder="اكتب نبذة عن نشاطك أو ضع رابط الصفحة / الموقع..." required></textarea>
+                <button class="mic-button consultation-mic" id="consultationMicButton" type="button" aria-label="Record a consultation voice note" data-en-label="Record a consultation voice note" data-ar-label="تسجيل فويس نوت للاستشارة">
+                  <span></span>
+                </button>
+              </div>
+              <p class="field-note" id="consultationVoiceStatus" data-en="You can record a WhatsApp-style voice note instead of typing." data-ar="يمكنك تسجيل فويس نوت مثل واتساب بدل الكتابة.">You can record a WhatsApp-style voice note instead of typing.</p>
+              <audio class="voice-preview" id="consultationVoicePreview" controls hidden></audio>
+            </div>
+
+            <div class="consultation-block wide">
+              <h3 data-en="How would you like us to contact you?" data-ar="كيف تفضل أن نتواصل معك؟">How would you like us to contact you?</h3>
+              <div class="contact-methods">
+                <label class="method-choice">
+                  <input type="radio" name="contactMethod" value="زوم ميتينج" required />
+                  <span data-en="Zoom meeting" data-ar="زوم ميتينج">Zoom meeting</span>
+                </label>
+                <label class="method-choice">
+                  <input type="radio" name="contactMethod" value="جوجل ميت" />
+                  <span data-en="Google Meet" data-ar="جوجل ميت">Google Meet</span>
+                </label>
+                <label class="method-choice">
+                  <input type="radio" name="contactMethod" value="مكالمة هاتفية" />
+                  <span data-en="Phone call" data-ar="مكالمة هاتفية">Phone call</span>
+                </label>
+                <label class="method-choice">
+                  <input type="radio" name="contactMethod" value="واتس آب" />
+                  <span data-en="WhatsApp" data-ar="واتس آب">WhatsApp</span>
+                </label>
+              </div>
+            </div>
+
+            <button class="submit-package consultation-submit" type="submit" data-en="Send request" data-ar="إرسال الطلب">Send request</button>
+          </form>
+
+          <div class="consultation-success" id="consultationSuccess" hidden>
+            <div class="success-check" aria-hidden="true"></div>
+            <h3 data-en="We have received your request and are now matching you with one of our professional experts to contact you and help you." data-ar="لقد استلمنا طلبك، ونرشح لك الآن خبيرًا من خبرائنا المحترفين ليتواصل معك ويساعدك.">We have received your request and are now matching you with one of our professional experts to contact you and help you.</h3>
+            <p data-en="We are happy to help you develop your field." data-ar="سعداء بأننا سنساعدك على تطوير مجالك.">We are happy to help you develop your field.</p>
+          </div>
+        </section>
+
+        <section class="work band" id="work">
+          <div class="section-number">02</div>
+          <div class="section-head portfolio-head reveal">
+            <p class="eyebrow" data-en="Portfolio" data-ar="أعمالنا">Portfolio</p>
+            <h2 data-en="Choose a business field to explore our work." data-ar="اختر مجالًا وشاهد أعمالنا داخله.">
+              Choose a business planet to explore our work.
+            </h2>
+            <p
+              class="portfolio-intro"
+              data-en="Each field opens in a dedicated page with clients, logos, and work samples. We will replace this placeholder content with your real data later."
+              data-ar="كل مجال له صفحة أعمال منفصلة تجمع العملاء، الشعارات، ونماذج العمل الخاصة به. هذه بيانات مؤقتة إلى أن ترسل البيانات الحقيقية."
+            >
+              Each field opens in a dedicated page with clients, logos, and work samples. We will replace this placeholder content with your real data later.
+            </p>
+          </div>
+
+          <div class="portfolio-galaxy reveal" aria-label="Portfolio fields">
+            <a class="field-planet planet-food" href="portfolio-field.html?field=food" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="Restaurants & Cafes" data-ar="مطاعم وكافيهات">Restaurants & Cafes</strong>
+              <small data-en="Shoots, reels, orders, launches" data-ar="تصوير، ريلز، طلبات، افتتاحات">Shoots, reels, orders, launches</small>
+            </a>
+            <a class="field-planet planet-medical" href="portfolio-field.html?field=medical" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="Clinics & Medical Centers" data-ar="عيادات ومراكز طبية">Clinics & Medical Centers</strong>
+              <small data-en="Trust, bookings, leads, awareness" data-ar="ثقة، حجوزات، Leads، توعية">Trust, bookings, leads, awareness</small>
+            </a>
+            <a class="field-planet planet-realestate" href="portfolio-field.html?field=realestate" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="Real Estate & Finishing" data-ar="عقارات وتشطيبات">Real Estate & Finishing</strong>
+              <small data-en="Projects, viewings, WhatsApp" data-ar="مشروعات، معاينات، واتساب">Projects, viewings, WhatsApp</small>
+            </a>
+            <a class="field-planet planet-education" href="portfolio-field.html?field=education" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="Education & Training" data-ar="تعليم وتدريب">Education & Training</strong>
+              <small data-en="Courses, enrollments, launches" data-ar="كورسات، تسجيلات، إطلاق">Courses, enrollments, launches</small>
+            </a>
+            <a class="field-planet planet-commerce" href="portfolio-field.html?field=commerce" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="E-commerce" data-ar="E-commerce">E-commerce</strong>
+              <small data-en="Sales, catalog, retargeting" data-ar="مبيعات، كتالوج، Retargeting">Sales, catalog, retargeting</small>
+            </a>
+            <a class="field-planet planet-beauty" href="portfolio-field.html?field=beauty" target="_blank" rel="noreferrer">
+              <span class="planet-core"></span>
+              <strong data-en="Beauty & Lifestyle" data-ar="تجميل ولايف ستايل">Beauty & Lifestyle</strong>
+              <small data-en="Bookings, offers, visual identity" data-ar="حجوزات، عروض، هوية بصرية">Bookings, offers, visual identity</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="process company-services" id="process">
+          <div class="section-head services-head reveal">
+            <p class="eyebrow" data-en="Services" data-ar="خدماتنا">Services</p>
+            <h2 data-en="What our company provides" data-ar="ما تقدمه شركتنا">What our company provides</h2>
+            <p
+              class="services-intro"
+              data-en="Marketing and content production services working as one growth system for your business"
+              data-ar="خدمات تسويق وإنتاج محتوى تعمل كنظام واحد لنمو مشروعك"
+            >
+              خدمات تسويق وإنتاج محتوى تعمل كنظام واحد لنمو مشروعك
+            </p>
+          </div>
+          <div class="service-universe">
+            <a class="service-card service-social reveal" href="service-detail.html?service=social" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>01</strong>
+              <h3 data-en="Social Media Management" data-ar="إدارة السوشيال ميديا">Social Media Management</h3>
+              <p data-en="Content plans, publishing, monthly ideas, engagement follow-up, and account improvement." data-ar="خطة محتوى، نشر، أفكار شهرية، متابعة التعليقات والرسائل، وتحسين شكل الحساب.">Content plans, publishing, monthly ideas, engagement follow-up, and account improvement.</p>
+            </a>
+            <a class="service-card service-photo reveal" href="service-detail.html?service=photo" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>02</strong>
+              <h3 data-en="Product & Service Photography" data-ar="تصوير منتجات وخدمات">Product & Service Photography</h3>
+              <p data-en="Professional shoots for products, places, teams, and ad-ready visuals." data-ar="جلسات تصوير احترافية للمنتجات، المكان، الفريق، وتجهيز صور قابلة للإعلانات.">Professional shoots for products, places, teams, and ad-ready visuals.</p>
+            </a>
+            <a class="service-card service-video reveal" href="service-detail.html?service=video" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>03</strong>
+              <h3 data-en="Reels & Short Videos" data-ar="ريلز وفيديوهات قصيرة">Reels & Short Videos</h3>
+              <p data-en="Ideas, scripts, shooting, and editing for short videos across TikTok, Instagram, and Facebook." data-ar="أفكار وسيناريو وتصوير ومونتاج لفيديوهات سريعة مناسبة لتيك توك وإنستجرام وفيسبوك.">Ideas, scripts, shooting, and editing for short videos across TikTok, Instagram, and Facebook.</p>
+            </a>
+            <a class="service-card service-ads reveal" href="service-detail.html?service=ads" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>04</strong>
+              <h3 data-en="Paid Ads Management" data-ar="إدارة الإعلانات الممولة">Paid Ads Management</h3>
+              <p data-en="Meta, Google, and TikTok ads with targeting, creative tests, and performance optimization." data-ar="إعلانات Meta وGoogle وTikTok، استهداف، اختبار إبداعي، وتحسين التكلفة والنتائج.">Meta, Google, and TikTok ads with targeting, creative tests, and performance optimization.</p>
+            </a>
+            <a class="service-card service-brand reveal" href="service-detail.html?service=brand" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>05</strong>
+              <h3 data-en="Branding & Visual Identity" data-ar="هوية بصرية وبراندنج">Branding & Visual Identity</h3>
+              <p data-en="Brand look, colors, templates, presentation style, and customer-facing identity." data-ar="تطوير شكل البراند، الألوان، القوالب، أسلوب العرض، وطريقة ظهورك أمام العملاء.">Brand look, colors, templates, presentation style, and customer-facing identity.</p>
+            </a>
+            <a class="service-card service-copy reveal" href="service-detail.html?service=copy" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>06</strong>
+              <h3 data-en="Content & Ad Copywriting" data-ar="كتابة المحتوى والإعلانات">Content & Ad Copywriting</h3>
+              <p data-en="Copywriting for posts, ads, offers, product descriptions, sales messages, and follow-ups." data-ar="Copywriting للبوستات، الإعلانات، العروض، وصف المنتجات، ورسائل البيع والمتابعة.">Copywriting for posts, ads, offers, product descriptions, sales messages, and follow-ups.</p>
+            </a>
+            <a class="service-card service-motion reveal" href="service-detail.html?service=motion" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>07</strong>
+              <h3 data-en="Editing & Motion Graphics" data-ar="مونتاج وموشن جرافيك">Editing & Motion Graphics</h3>
+              <p data-en="Turning footage and information into structured videos with strong rhythm and identity." data-ar="تحويل اللقطات والمعلومات إلى فيديوهات منظمة بإيقاع مناسب وهوية بصرية واضحة.">Turning footage and information into structured videos with strong rhythm and identity.</p>
+            </a>
+            <a class="service-card service-web reveal" href="service-detail.html?service=web" target="_blank" rel="noreferrer">
+              <span class="service-icon" aria-hidden="true"></span>
+              <strong>08</strong>
+              <h3 data-en="Landing Pages & Websites" data-ar="صفحات هبوط ومواقع">Landing Pages & Websites</h3>
+              <p data-en="Landing pages and websites that help customers understand, contact, and convert easily." data-ar="Landing Pages ومواقع تساعد العميل يفهم العرض ويتواصل أو يطلب الخدمة بسهولة.">Landing pages and websites that help customers understand, contact, and convert easily.</p>
+            </a>
+          </div>
+        </section>
+
+        <section class="contact band" id="contact">
+          <div class="contact-copy reveal">
+            <p class="eyebrow" data-en="Contact us" data-ar="تواصل معنا">Contact us</p>
+            <h2 data-en="We are ready to hear from you." data-ar="جاهزون لسماعك.">
+              We are ready to hear from you.
+            </h2>
+            <p
+              data-en="Reach Multi Power through phone, WhatsApp, email, or visit our location on Google Maps."
+              data-ar="يمكنك التواصل مع Multi Power من خلال الموبايل، واتساب، البريد الإلكتروني، أو زيارة موقعنا على Google Maps."
+            >
+              Reach Multi Power through phone, WhatsApp, email, or visit our location on Google Maps.
+            </p>
+            <div class="contact-map">
+              <iframe
+                title="Multi Power location on Google Maps"
+                src="https://www.google.com/maps?q=Multi%20Power%20Egypt&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <a href="https://maps.app.goo.gl/shqn6MKsdXQknnRp7" target="_blank" rel="noreferrer" data-en="Open location on Google Maps" data-ar="افتح اللوكيشن على Google Maps">
+                Open location on Google Maps
+              </a>
+            </div>
+          </div>
+          <div class="contact-actions reveal">
+            <a class="contact-link" href="tel:01015520052">
+              <span data-en="Mobile phone" data-ar="رقم هاتف محمول">Mobile phone</span>
+              <strong>01015520052</strong>
+            </a>
+            <a class="contact-link" href="tel:0233044596">
+              <span data-en="Landline" data-ar="هاتف أرضي">Landline</span>
+              <strong>0233044596</strong>
+            </a>
+            <a class="contact-link" href="https://wa.me/201096999900" target="_blank" rel="noreferrer">
+              <span data-en="WhatsApp" data-ar="واتس آب">WhatsApp</span>
+              <strong>01096999900</strong>
+            </a>
+            <a class="contact-link" href="mailto:info@multipowereg.com">
+              <span data-en="Email" data-ar="البريد الإلكتروني">Email</span>
+              <strong>info@multipowereg.com</strong>
+            </a>
+            <div class="contact-link">
+              <span data-en="Tax number" data-ar="الرقم الضريبي">Tax number</span>
+              <strong>602173444</strong>
+            </div>
+            <div class="contact-link">
+              <span data-en="Commercial registry issue date" data-ar="تاريخ إصدار السجل">Commercial registry issue date</span>
+              <strong>2020-11-03</strong>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© <span id="year"></span> Multi Power</p>
+        <a href="#top" data-en="Back to top" data-ar="العودة للأعلى">Back to top</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

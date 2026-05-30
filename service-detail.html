@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi Power | Service Detail</title>
+    <meta name="description" content="Detailed service page for Multi Power marketing and content production services." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=success-1" />
+  </head>
+  <body dir="ltr">
+    <div class="site-shell service-detail-shell">
+      <header class="site-header" id="top">
+        <a class="brand" href="index.html#top" aria-label="Multi Power home">
+          <img src="assets/logo.png" alt="Multi Power logo" />
+          <span>Multi Power</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html#services" data-en="Free Consultation" data-ar="استشارة مجانية">Free Consultation</a>
+          <a href="index.html#work" data-en="Work" data-ar="الأعمال">Work</a>
+          <a href="index.html#process" data-en="Services" data-ar="خدماتنا">Services</a>
+          <a href="courses.html" data-en="Courses" data-ar="كورسات">Courses</a>
+          <a href="index.html#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="lang-toggle" type="button" aria-label="Switch language">AR</button>
+          <a class="header-cta" href="https://wa.me/201015520052" target="_blank" rel="noreferrer">
+            <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section class="service-detail-hero">
+          <a class="back-link" href="index.html#process" data-en="Back to services" data-ar="العودة إلى الخدمات">Back to services</a>
+          <div class="service-detail-icon" id="serviceDetailIcon" aria-hidden="true"></div>
+          <div class="service-detail-copy">
+            <p class="eyebrow" id="serviceDetailEyebrow">Service</p>
+            <h1 id="serviceDetailTitle">Service details</h1>
+            <p id="serviceDetailDescription">A detailed explanation of the service and what is delivered inside it.</p>
+          </div>
+        </section>
+
+        <section class="detail-section">
+          <div class="detail-section-head">
+            <span>01</span>
+            <h2 data-en="What does the service include?" data-ar="ماذا تشمل الخدمة؟">What does the service include?</h2>
+          </div>
+          <div class="detail-service-grid" id="serviceDetailIncludes"></div>
+        </section>
+
+        <section class="detail-section">
+          <div class="detail-section-head">
+            <span>02</span>
+            <h2 data-en="Execution process" data-ar="طريقة التنفيذ">Execution process</h2>
+          </div>
+          <div class="detail-work-grid" id="serviceDetailFlow"></div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
